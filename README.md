@@ -272,3 +272,5 @@ PDF parsing uses only local Ollama — no PHI is sent to external services. When
 Copyright (C) 2025 Nidhi Menon
 
 This project is licensed under the GNU General Public License v3.0 — see the [LICENSE](LICENSE) file for details.
+
+Not covered by the GPL: the product clips in `docs/clips/` and the founder photo `docs/assets/founder.jpg` (all rights reserved; see the license notes next to them). The website fonts in `docs/assets/fonts/` are under the SIL Open Font License; the license texts are in the same folder.
