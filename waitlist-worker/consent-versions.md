@@ -2,15 +2,31 @@
 
 The exact text shown beside the waitlist form. `consent_version` stored with each signup
 refers to one of these. Never edit a published version: add a new one (and add its id to
-`KNOWN_CONSENT_VERSIONS` in `src/index.js` and to `CONSENT_VERSION` in `docs/index.html`).
+`KNOWN_CONSENT_VERSIONS` or `ANSWER_CONSENT_VERSIONS` in `src/index.js` and to the signup script).
 
-## 2026-10-29-v1 (first published)
+## 2026-11-28-v2 (not yet published)
 
-Beside the button on the landing page:
+A required checkbox:
 
-> By joining, you agree to get occasional emails from HealthSteward about the consumer app.
-> You can ask to be removed at any time. Please don't share any medical or health
-> information here.
->
-> We store your email, your first name if you give it, and when you joined. Nothing else,
-> and no third-party trackers. See the privacy notice.
+> I'm 18 or older and get or manage healthcare in the US
+
+Under the button:
+
+> In development. Joining means occasional emails about the app. Ask to be removed anytime.
+> Privacy notice
+
+## answers-2026-11-28-v1 (not yet published)
+
+A required checkbox for the optional questions, unticked by default:
+
+> I agree to HealthSteward collecting my answers, including my role and doctor and portal
+> counts, and linking them to my email, to understand care needs, plan the app and pricing, and
+> contact early users.
+
+Directly under the checkbox:
+
+> We don't share these answers. Withdraw anytime at contact@healthstewardai.com. Consumer
+> health data privacy policy
+
+If the questions, uses or recipients change, add a new version and update the health data
+privacy policy first.

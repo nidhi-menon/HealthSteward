@@ -12,7 +12,7 @@ sent(){ grep -c "Subject: HealthSteward waitlist" "$LOG"; }
 
 rm -rf .wrangler
 npx wrangler d1 execute healthsteward-waitlist --local --file=schema.sql >/dev/null 2>&1
-npx wrangler d1 execute healthsteward-waitlist --local --command "INSERT INTO waitlist (email,first_name,consent_version,consented_at) VALUES ('old@example.com','Old','v','2026-10-01T10:00:00.000Z'),('a@example.com','Ann','v','2026-10-28T18:30:00.000Z'),('b@example.com',NULL,'v','2026-10-30T20:15:00.000Z')" >/dev/null 2>&1
+npx wrangler d1 execute healthsteward-waitlist --local --command "INSERT INTO waitlist (email,consent_version,consented_at) VALUES ('old@example.com','v','2026-10-01T10:00:00.000Z'),('a@example.com','v','2026-10-28T18:30:00.000Z'),('b@example.com','v','2026-10-30T20:15:00.000Z')" >/dev/null 2>&1
 (npx wrangler dev --port $PORT >"$LOG" 2>&1 &)
 trap 'pkill -f "wrangler dev" 2>/dev/null; rm -rf .wrangler "$LOG"' EXIT
 for i in $(seq 1 40); do curl -s -o /dev/null -X OPTIONS localhost:$PORT/join && break; sleep 1; done
@@ -24,4 +24,6 @@ run 2026-11-07T05:00:00; [ "$(sent)" = 1 ] && ok "skips Fri 9pm PST (Sat 05:00 U
 run 2026-11-07T06:00:00; [ "$(sent)" = 2 ] && ok "sends Fri 10pm PST (Sat 06:00 UTC)" || bad "PST send"
 grep -q "Subject: HealthSteward waitlist: 0 new this week (3 total)" "$LOG" && ok "empty week still sends, 0 new" || bad "empty week"
 run 2026-10-30T05:00:00; [ "$(sent)" = 2 ] && ok "skips other weekdays" || bad "weekday skip"
+curl -s -o /dev/null "localhost:$PORT/cdn-cgi/local/scheduled?cron=30+*+*+*+*&time=$(ms 2026-11-07T06:30:00)"; sleep 1.5
+[ "$(sent)" = 2 ] && ok "hourly purge run never sends the digest" || bad "hourly run sent a digest"
 [ $fail = 0 ] && echo "ALL PASSED" || { echo "SOME FAILED"; exit 1; }

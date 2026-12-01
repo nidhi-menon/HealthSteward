@@ -12,10 +12,11 @@ binding = "DB"
 database_name = "healthsteward-waitlist"
 database_id = "6623040d-308a-49c1-9d91-e2397c044364"
 
-# Weekly digest: Friday 10pm Pacific. Cron is UTC and weekdays count from Sunday=1, so fire
+# First: weekly digest, Friday 10pm Pacific. Cron is UTC and weekdays count from Sunday=1, so fire
 # Saturday 05:00 and 06:00 UTC and let the Worker pick the one that is 10pm Pacific.
+# Second: hourly deletion of short-lived records.
 [triggers]
-crons = ["0 5,6 * * sat"]
+crons = ["0 5,6 * * sat", "30 * * * *"]
 
 # Sends the digest. Needs the Email Service binding; the recipient (DIGEST_TO) is a Worker secret
 # so the address is not published in this public repo.
