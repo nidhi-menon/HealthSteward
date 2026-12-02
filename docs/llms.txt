@@ -1,0 +1,17 @@
+# HealthSteward
+
+> AI care coordinator for patients navigating fragmented healthcare.
+
+We're building an app designed to help patients and caregivers keep health records together, prepare for visits, and share chosen parts with people they trust. It is in development and not yet available. It is not a substitute for clinical judgment. An open-source version 1.0 (GPLv3), which runs on your own computer, is available now and needs some technical setup.
+
+## Pages
+
+- [Home](https://healthstewardai.com/): the app being built, common questions and the waitlist
+- [Pricing](https://healthstewardai.com/pricing.html): tentative plans and prices; nothing is for sale yet
+- [Early-access terms](https://healthstewardai.com/early-access-terms.html): the free period for early users
+- [Early open-source version](https://healthstewardai.com/open-source.html): what version 1.0 does and how it handles data
+- [Privacy](https://healthstewardai.com/privacy.html): what the website and waitlist collect
+- [Consumer health data privacy policy](https://healthstewardai.com/health-privacy.html): the optional healthcare questions
+- [Source code](https://github.com/nidhi-menon/HealthSteward)
+
+Contact: contact@healthstewardai.com

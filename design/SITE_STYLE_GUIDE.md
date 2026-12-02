@@ -2,7 +2,23 @@
 
 Governs the public site under `docs/` (served via GitHub Pages; the technical design doc lives unpublished in `design/tdd.html`). Read this before editing any page, and update it when a genuinely new pattern gets introduced — this is a living reference.
 
+**Two systems.** The public pages in `docs/` follow "Public site (December 2026 redesign)" just below. Every section after it (palette, typography, layout, diagrams, badges, deep dives) describes the older monospace-and-paper look used by `design/tdd.html`; the accessibility checklist and content principles apply to both.
+
 ---
+
+## Public site (December 2026 redesign)
+
+Pages: `index.html` (homepage), `pricing.html`, `waitlist.html`, `privacy.html`, `health-privacy.html`, `early-access-terms.html`, `open-source.html`, `404.html`. Each is a standalone static file with its CSS inline. The header, footer, theme script and base styles are copied between pages, so change them in every page together. `404.html` is the only page that must use root-relative links (`/assets/...`), because GitHub Pages serves it at whatever address was mistyped.
+
+- **Tokens** (light): `--bg #fbf6ee`, `--sage #e0ece1`, `--panel #fffdf9`, `--ink #1f2a28`, `--soft #4b5753`, `--brand #20464c`, `--accent #8a5a17`, `--focus #047857`. Dark: `--bg #0f221a`, `--ink #dcd8cb`, `--brand #d9b46c`. Light and dark are set with `data-theme` on `<html>` from `?theme=`, then `localStorage` (`hs-theme`), then the system setting; the header button toggles it. Recompute contrast for every changed text/background pair in both themes.
+- **Type:** Fraunces (headings), Source Sans 3 (body), Newsreader (quote cards), self-hosted in `assets/fonts/` with the SIL Open Font License texts beside them. No external font requests.
+- **Audience switch:** the homepage has a patient view and a caregiver view. Wrap per-audience text in `data-for="me"` and `data-for="care"` spans; `?for=caregiver` opens the caregiver view. Caregiver-view lines are written from the caregiver's point of view.
+- **Components:** sticky offer bar (remove it when the early-user places are gone); feature tabs with Previous/Next buttons under the panels; quote cards that swipe sideways on phones; FAQ where opening a question closes the previous one; signup popup; "Back to top" link in the footer.
+- **Signup and counts:** `assets/waitlist.js` posts to the waitlist service. `assets/analytics.js` loads Umami (no cookies) only on the live domains and never sends an email address or an answer.
+- **Health data privacy policy:** a separate page with its own footer link, as Washington's attorney general guidance expects. Keep it separate from the general privacy notice, and keep both free of promises the product doesn't keep.
+- **Copy rules:** say "we're building" and "designed to"; no absolute claims; no unverifiable privacy claims; don't name vendors or competitors; pricing is labelled tentative until launch; the example patient is Emily.
+- **Licensing of assets:** the founder photo and product clips are not GPL (license notes sit in their folders); fonts are OFL.
+- **Before adding or changing a page:** check it in light and dark, at 320px, 390px and 1440px, with the keyboard, and with an automated accessibility check.
 
 ## Palette
 
