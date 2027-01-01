@@ -3,7 +3,7 @@
 > **An AI care coordinator for patients navigating fragmented healthcare.**
 > Your care is split across specialists on different systems, none talking to each other, and you end up holding the whole picture. HealthSteward is being built to take on that coordination work: one continuous record, a prep brief for every visit, and a "Village" of people you trust.
 >
-> **This repository is the open-source v1.0.** It runs on your machine (local models by default, with optional Claude or OpenAI-compatible providers), turns uploaded after-visit summaries into a record, action items, and visit prep, and has been tested on synthetic cases and a few real documents, not yet with real patients. A hosted consumer app is in development: [join the waitlist](https://healthstewardai.com/?to=waitlist#waitlist).
+> **This repository is the open-source v1.0.** It runs on your machine (local models by default, with optional Claude or OpenAI-compatible providers), turns uploaded after-visit summaries into a record, action items, and visit prep, and has been tested on synthetic cases and a few real documents, not yet with real patients. The consumer app is now Ekavya, in development: [join the waitlist](https://ekavyahealth.com/waitlist).
 
 ![license](https://img.shields.io/badge/license-GPL--3.0-20464c)
 ![python](https://img.shields.io/badge/python-3.11+-2f626a)
@@ -11,7 +11,7 @@
 ![release](https://img.shields.io/github/v/release/nidhi-menon/HealthSteward?include_prereleases&color=20464c)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22181289.svg)](https://doi.org/10.5281/zenodo.22181289)
 
-**[Website](https://healthstewardai.com/) · [LinkedIn](https://www.linkedin.com/company/healthsteward-ai/) · [GitHub Discussions](https://github.com/nidhi-menon/HealthSteward/discussions) · [Report a Bug](https://github.com/nidhi-menon/HealthSteward/issues) · [Request a Feature](https://github.com/nidhi-menon/HealthSteward/issues) · [Contact](mailto:contact@healthstewardai.com)**
+**[Website](https://healthstewardai.com/) · [LinkedIn](https://www.linkedin.com/company/ekavyahealth/) · [GitHub Discussions](https://github.com/nidhi-menon/HealthSteward/discussions) · [Report a Bug](https://github.com/nidhi-menon/HealthSteward/issues) · [Request a Feature](https://github.com/nidhi-menon/HealthSteward/issues) · [Contact](mailto:contact@healthstewardai.com)**
 
 If HealthSteward is useful to you, consider giving it a ⭐ — it helps this reach more people navigating fragmented care.
 
@@ -273,4 +273,4 @@ Copyright (C) 2025 Nidhi Menon
 
 This project is licensed under the GNU General Public License v3.0 — see the [LICENSE](LICENSE) file for details.
 
-Not covered by the GPL: the product clips in `docs/clips/` and the founder photo `docs/assets/founder.jpg` (all rights reserved; see the license notes next to them). The website fonts in `docs/assets/fonts/` are under the SIL Open Font License; the license texts are in the same folder.
+Not covered by the GPL: the founder photo `docs/assets/founder.jpg` (see the license note next to it) and the Ekavya wordmark `docs/assets/brand/ekavya-wordmark.svg` (all rights reserved). The website fonts in `docs/assets/fonts/` are under the SIL Open Font License; the license texts are in the same folder.

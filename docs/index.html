@@ -1,50 +1,62 @@
 <!doctype html>
-<html lang="en" data-theme="light" data-who="me">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8">
+<script>if(new URLSearchParams(location.search).get("to")==="waitlist"||location.hash==="#waitlist")location.replace("https://ekavyahealth.com/?to=waitlist")</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>HealthSteward: AI care coordinator for patients</title>
-<meta name="description" content="AI care coordinator for patients navigating fragmented healthcare. We’re building the app: join the waitlist.">
+<title>HealthSteward | Open source</title>
+<meta name="description" content="The open-source version of HealthSteward, which runs on your own computer. The consumer app is now Ekavya.">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="apple-touch-icon" href="assets/brand/mark-180.png">
 <link rel="canonical" href="https://healthstewardai.com/">
 <meta name="theme-color" content="#20464c">
 <meta name="google-site-verification" content="KJbkC1jDcb2b_A_LWv6G5lQa-ROrikM86w5-Eeb1Sr8" />
 
+<!-- Open Graph / Twitter Card — explicit tags so link previews (LinkedIn, Slack, etc.)
+     show the project identity, not whatever heading text a scraper falls back to
+     scanning when these are absent. -->
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://healthstewardai.com/">
-<meta property="og:title" content="HealthSteward: AI care coordinator for patients">
-<meta property="og:description" content="AI care coordinator for patients navigating fragmented healthcare. We’re building the app: join the waitlist.">
+<meta property="og:title" content="HealthSteward early open-source version">
+<meta property="og:description" content="The open-source version of HealthSteward, which runs on your own computer. The consumer app is now Ekavya.">
 <meta property="og:image" content="https://healthstewardai.com/assets/og-card.png">
 <meta property="og:image:width" content="2400">
 <meta property="og:image:height" content="1260">
 <meta property="og:image:alt" content="HealthSteward: AI care coordinator for patients navigating fragmented healthcare">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="HealthSteward: AI care coordinator for patients">
-<meta name="twitter:description" content="AI care coordinator for patients navigating fragmented healthcare. We’re building the app: join the waitlist.">
+<meta name="twitter:title" content="HealthSteward early open-source version">
+<meta name="twitter:description" content="The open-source version of HealthSteward, which runs on your own computer. The consumer app is now Ekavya.">
 <meta name="twitter:image" content="https://healthstewardai.com/assets/og-card.png">
 <meta name="twitter:image:alt" content="HealthSteward: AI care coordinator for patients navigating fragmented healthcare">
 
+<!-- JSON-LD structured data — helps search engines understand this as a
+     software product (category, license, price=free) rather than just a
+     generic page, and is a prerequisite for any potential rich-result
+     display in search. -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Organization",
+  "@type": "SoftwareApplication",
   "name": "HealthSteward",
-  "url": "https://healthstewardai.com/",
-  "email": "contact@healthstewardai.com",
   "description": "AI care coordinator for patients navigating fragmented healthcare.",
-  "logo": "https://raw.githubusercontent.com/nidhi-menon/HealthSteward/main/docs/assets/brand/mark-512.png",
-  "founder": { "@type": "Person", "name": "Nidhi Menon" },
-  "sameAs": [
-    "https://github.com/nidhi-menon/HealthSteward",
-    "https://www.linkedin.com/company/healthsteward-ai/"
-  ]
+  "url": "https://healthstewardai.com/",
+  "image": "https://healthstewardai.com/assets/og-card.png",
+  "applicationCategory": "HealthApplication",
+  "operatingSystem": "Cross-platform (self-hosted)",
+  "softwareVersion": "1.0.0",
+  "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+  "codeRepository": "https://github.com/nidhi-menon/HealthSteward",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Nidhi Menon"
+  }
 }
 </script>
-<script type="application/ld+json">
-{ "@context": "https://schema.org", "@type": "WebSite", "name": "HealthSteward", "url": "https://healthstewardai.com/" }
-</script>
-<script>(function(){var t;try{t=localStorage.getItem("hs-theme")}catch(e){}var q=new URLSearchParams(location.search).get("theme");document.documentElement.dataset.theme=q||t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")})()</script>
 <link rel="stylesheet" href="assets/fonts/fonts.css">
 <style>
 :root{
@@ -298,396 +310,148 @@ html{scroll-padding-top:64px}
 /* shorter screens: keep the signup button on the first screen */
 @media(max-height:880px){.hero{padding-top:80px;padding-bottom:40px}.hero-grid{padding-top:0}.hero .tabs{margin-bottom:14px}.hero .eyebrow{margin-bottom:.4rem}.hero h1{font-size:clamp(2.1rem,min(5vw,6.2vh),3.3rem);margin-bottom:.3em}.hero .sub{font-size:1.1rem;margin-bottom:.5em}.hero .signup{margin:4px 0 8px;row-gap:6px}}
 </style>
+<style>
+.page-hero{padding-bottom:56px}
+.page-hero .wrap,.doc{max-width:780px}
+.page-hero p,.page-hero .fine,.doc p{max-width:none}
+.doc li{margin-bottom:.35em}
+.legal-hero{padding-bottom:0}
+.hero.legal-hero .sub{margin-bottom:0}
+section.legal-body{padding:40px 0 64px}
+.doc.legal h2{font-size:1.5rem;margin:40px 0 12px}
+.doc.legal h2:first-child{margin-top:0}
+.doc.legal p,.doc.legal ul{margin:0 0 12px}
+.doc.legal ul{padding-left:1.3em}
+.page-hero h1{font-size:clamp(2.1rem,4.4vw,3.1rem)}
+.page-hero .wrap{padding-top:34px}
+.hero .page-btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btn.outline{background:none;color:inherit;border:1.5px solid currentColor}
+.hero .btn.solid{background:var(--hero-btn);color:var(--hero-btn-ink)}
+section{padding:60px 0}
+.doc h2{font-size:clamp(1.6rem,2.6vw,2.1rem)}
+.doc h3{margin-top:28px;font-size:1.25rem}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:24px 0}
+.pair .card h3{margin-top:0}
+pre{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;overflow-x:auto;font:14px/1.7 ui-monospace,Menlo,monospace;margin:0 0 20px}
+.draft{border:2px dashed var(--brand);border-radius:18px;padding:22px 24px;margin:28px 0;background:var(--card)}
+.draft .tag{font-weight:700;color:var(--brand);margin-bottom:8px}
+.doc a{overflow-wrap:anywhere}
+.band-deep a{color:inherit}
+.pair .card:last-child:nth-child(odd){grid-column:1/-1}
+.join,.join .doc{text-align:center}
+.join .signup{margin-left:auto;margin-right:auto;justify-content:center}
+.join .age{justify-content:center}
+.join p.sub,.join p.fine{max-width:560px;margin-left:auto;margin-right:auto}
+.page-hero .wrap.wide,.doc.wide{max-width:980px}
+.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:24px 0}
+.doc .tier h3{display:flex;flex-wrap:wrap;align-items:center;gap:10px;min-height:34px;margin:0 0 8px;font-size:1.4rem}
+.tier h3 .status{font:700 .8rem/1.5 'Source Sans 3',sans-serif}
+.tier.pick{border:2px solid var(--brand)}
+.doc .tier p{margin:0 0 6px}
+.tier .amount{font:600 2.3rem/1.15 var(--head);color:var(--brand)}
+.tier .amount span{font-size:1.1rem}
+.doc .tier .who-for{margin:14px 0 0;color:var(--ink)}
+.compare{width:100%;border-collapse:separate;border-spacing:0;margin:0 0 16px;background:var(--card);border:1px solid var(--line);border-radius:18px}
+.compare caption{text-align:left;color:var(--soft);font-weight:700;padding:0 0 10px}
+.compare th,.compare td{padding:12px 14px;border-top:1px solid var(--line);vertical-align:middle;line-height:1.35}
+.compare thead th{border-top:0;font:600 1.15rem/1.3 var(--head)}
+.compare th:first-child{text-align:left}
+.compare tbody th{font-weight:600;width:46%}
+.compare thead th+th,.compare td{text-align:center;width:18%}
+.doc.legal p.foot{font-size:.9rem;color:var(--soft)}
+.compare small{display:block;font-weight:400;color:var(--soft);font-size:.9rem}
+.compare .pick{background:var(--tint)}
+.compare .tick{color:var(--brand);font-weight:700;font-size:1.25rem}
+.compare .dash{color:var(--soft);font-size:1.25rem}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:600px){.compare{font-size:.88rem}.compare th,.compare td{padding:10px 6px}.compare th:first-child{padding-left:12px}.compare thead th{font-size:1rem}.compare tbody th{width:40%}.compare small{font-size:.82rem}}
+@media(max-width:820px){.tiers{grid-template-columns:1fr}}
+@media(max-width:700px){.pair{grid-template-columns:1fr}}
+</style>
+<style>
+.moved{display:grid;justify-items:center;gap:14px;text-align:center;background:#1B475D;color:#F5F8F8;border-radius:22px;padding:28px 22px;margin:0 0 40px;box-shadow:0 18px 44px rgba(18,38,47,.22)}
+.moved img{display:block;height:84px;width:auto}
+.moved p{margin:0;font-size:1.3rem}
+.moved .btn:focus-visible{outline-color:#F5F8F8}
+html body .btn.ek{background:#E4763F;color:#12262F;border:0}
+@media(max-width:760px){header nav a:not(.btn){display:inline}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<aside class="offerbar" aria-label="Early user offer">
-  <p><span aria-hidden="true">★ </span><strong>100 early users get 3 months free.</strong> <a href="early-access-terms.html">Terms apply</a></p>
-</aside>
-
 <header class="wrap">
-    <a class="logo" href="#"><svg viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="1.5" y="1.5" width="17" height="17"/><path d="M4.5 6.5h11M4.5 14.5H11" stroke-linecap="square"/><rect x="4.5" y="9.3" width="11" height="2.4" fill="var(--hero-accent)" stroke="none"/></svg><span>HealthSteward</span></a>
+    <a class="logo" href="/"><svg viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="1.5" y="1.5" width="17" height="17"/><path d="M4.5 6.5h11M4.5 14.5H11" stroke-linecap="square"/><rect x="4.5" y="9.3" width="11" height="2.4" fill="var(--hero-accent)" stroke="none"/></svg><span>HealthSteward</span></a>
     <nav aria-label="Main">
-      <a href="#how">How it helps</a><a href="pricing.html">Pricing</a><a href="#story">Our story</a><a href="#faq">FAQ</a>
-      <button class="theme" type="button" aria-label="Switch to dark mode"><svg class="moon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M20 15.5A8.5 8.5 0 018.5 4 8.5 8.5 0 1020 15.5z"/></svg><svg class="sun" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg></button>
-      <a class="btn" href="#waitlist"><span>Join <span class="w1">the </span><span class="w2">waitlist</span></span></a>
+      <a href="https://github.com/nidhi-menon/HealthSteward">GitHub</a>
+      <a class="btn ek" href="https://ekavyahealth.com/?ref=healthsteward">Go to Ekavya</a>
     </nav>
   </header>
 <main id="main" tabindex="-1">
-<div class="hero">
+<div class="hero page-hero">
   <div class="wrap">
-    <div class="hero-grid">
-      <div>
-        <div class="tabs" role="tablist" aria-label="Who is this for?">
-          <button role="tab" id="tab-me" data-who="me" aria-controls="hero-copy">For me</button>
-          <button role="tab" id="tab-care" data-who="care" aria-controls="hero-copy">For someone I care for</button>
-        </div>
-        <div id="hero-copy" role="tabpanel">
-        <p class="eyebrow">AI care coordinator for patients navigating fragmented healthcare</p>
-        <div data-for="me">
-          <h1>Stop being the <span class="nb">go-between</span> for your own doctors.</h1>
-          <p class="sub">We’re building HealthSteward to bring your records together and help you walk into every visit prepared.</p>
-        </div>
-        <div data-for="care">
-          <h1>Help with their care, without holding it all in your head.</h1>
-          <p class="sub">We’re building HealthSteward so the people you care for can share what you need, and you can prepare for visits together.</p>
-        </div>
-        <form class="signup" data-placement="hero" novalidate>
-          <div class="hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
-          <input type="email" aria-label="Email address" placeholder="you@example.com" autocomplete="email">
-          <label class="age"><input type="checkbox" name="adult"><span>I’m 18 or older and get or manage healthcare in the US</span></label>
-          <button class="btn">Get early access</button>
-        </form>
-        <p class="fine">In development. Joining means occasional emails about the app. Ask to be removed anytime. <a href="privacy.html">Privacy notice</a></p>
-        </div>
-      </div>
-
-      <div class="stage" id="stage">
-        <div aria-hidden="true">
-          <div class="frag" style="--x:1%;--y:2%;--r:-8deg"><small>Medical facility #1</small><b>Visit summary</b><i></i><i></i></div>
-          <div class="frag" style="--x:70%;--y:0%;--r:7deg"><small>Medical facility #2</small><b>Lab results</b><i></i><i></i></div>
-          <div class="frag" style="--x:36%;--y:19%;--r:3deg"><small>Printed handout</small><b>After-visit summary</b><i></i><i></i></div>
-          <div class="frag" style="--x:2%;--y:43%;--r:6deg"><small>Emailed PDF</small><b>Operative report</b><i></i><i></i></div>
-          <div class="frag" style="--x:68%;--y:40%;--r:-6deg"><small>Hospital imaging</small><b>MRI report</b><i></i><i></i></div>
-          <div class="frag" style="--x:34%;--y:66%;--r:-4deg"><small>Second opinion</small><b>Specialist note</b><i></i><i></i></div>
-          <div class="hub"><strong>HealthSteward</strong><span>One continuous record, and five ways to use it.</span></div>
-        </div>
-        <div class="ways">
-          <a href="#record"><b>1</b>One record</a><a href="#prep"><b>2</b>Visit prep</a>
-          <a href="#village"><b>3</b><span data-for="me">Your Village</span><span data-for="care">Their Village</span></a><a href="#ask"><b>4</b><span>Ask by text or voice <em class="later">Later</em></span></a>
-          <a href="#attention"><b>5</b>What needs attention</a>
-        </div>
-        <button class="replay" type="button">Replay</button>
-      </div>
+    <div class="moved">
+      <img src="/assets/brand/ekavya-wordmark.svg" alt="" width="161" height="84">
+      <p><strong>Looking for the consumer app? It is Ekavya now.</strong></p>
+      <a class="btn ek" href="https://ekavyahealth.com/?ref=healthsteward">Go to Ekavya</a>
+    </div>
+    <p class="eyebrow">Open source · version 1.0</p>
+    <h1>HealthSteward, the open-source version</h1>
+    <p class="sub">Version 1.0 brings together what your providers gave you, on your own computer, and helps you work out what to raise at your next appointment. It is free under GPLv3. It has been tested on synthetic cases and a few real documents, not with real patients.</p>
+    <p class="sub">It began as a small feasibility study, a first step to see what could work on your own computer. It isn’t a complete picture of where the consumer app is headed.</p>
+    <p class="fine">Local AI models by default. No cloud storage or sync. With the default settings, your records stay on your computer.</p>
+    <div class="page-btns">
+      <a class="btn solid" href="https://github.com/nidhi-menon/HealthSteward#quick-start">Set it up</a>
+      <a class="btn outline" href="https://github.com/nidhi-menon/HealthSteward">View the code</a>
     </div>
   </div>
 </div>
 
-<section class="center band-sage">
-  <div class="wrap">
-    <h2>Sound familiar?</h2>
-    <div class="voices" data-for="me" role="group" aria-label="Moments you may recognize">
-      <div class="card"><p class="who"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v5a5 5 0 0 0 10 0V3M6 3H4.5M16 3h1.5M11 13v2a5 5 0 0 0 10 0v-1.5"/><circle cx="21" cy="11" r="2.2"/></svg></span>Your doctor</p><p class="q">“So, what’s changed since the last time I saw you?”</p></div>
-      <div class="card"><p class="who"><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.2a6.5 6.5 0 0 1 3.5 5.8"/></svg></span>A friend or family member</p><p class="q">“Did any provider follow up about your lab or imaging results?”</p></div>
-      <div class="card"><p class="who"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H6.5A1.5 1.5 0 0 0 5 5.5v14A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5v-14A1.5 1.5 0 0 0 17.5 4H15M9 12h6M9 16h4"/><rect x="9" y="2.5" width="6" height="3.5" rx="1"/></svg></span>The medical assistant</p><p class="q">“Are you still taking all of these? Any new allergies or conditions?”</p></div>
-      <div class="card"><p class="who"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 15.5a4.5 4.5 0 0 1-.6-9 5.5 5.5 0 0 1 10.4.3 4.4 4.4 0 0 1-.8 8.7z"/><circle cx="8.5" cy="19" r="1.4"/><circle cx="5" cy="21.5" r=".8"/></svg></span>You</p><p class="q">“Oh, I forgot to ask the one thing I meant to.”</p></div>
-      <div class="card"><p class="who"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 15.5a4.5 4.5 0 0 1-.6-9 5.5 5.5 0 0 1 10.4.3 4.4 4.4 0 0 1-.8 8.7z"/><circle cx="8.5" cy="19" r="1.4"/><circle cx="5" cy="21.5" r=".8"/></svg></span>You</p><p class="q">“Oh no, I missed my repeat blood test.”</p></div>
-      <div class="card"><p class="who"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 15.5a4.5 4.5 0 0 1-.6-9 5.5 5.5 0 0 1 10.4.3 4.4 4.4 0 0 1-.8 8.7z"/><circle cx="8.5" cy="19" r="1.4"/><circle cx="5" cy="21.5" r=".8"/></svg></span>You</p><p class="q">“I forgot to book my <span style="white-space:nowrap">six-month</span> follow-up. Now she’s full until February.”</p></div>
-    </div>
-    <div class="voices" data-for="care" role="group" aria-label="Moments you may recognize">
-      <div class="card"><p class="who"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v5a5 5 0 0 0 10 0V3M6 3H4.5M16 3h1.5M11 13v2a5 5 0 0 0 10 0v-1.5"/><circle cx="21" cy="11" r="2.2"/></svg></span>Their doctor</p><p class="q">“So, what’s changed since the last visit?”</p></div>
-      <div class="card"><p class="who"><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.2a6.5 6.5 0 0 1 3.5 5.8"/></svg></span>Someone in the family</p><p class="q">“Who’s driving them to the appointment on Thursday?”</p></div>
-      <div class="card"><p class="who"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H6.5A1.5 1.5 0 0 0 5 5.5v14A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5v-14A1.5 1.5 0 0 0 17.5 4H15M9 12h6M9 16h4"/><rect x="9" y="2.5" width="6" height="3.5" rx="1"/></svg></span>The medical assistant</p><p class="q">“Are they still taking all of these? Any new allergies or conditions?”</p></div>
-      <div class="card"><p class="who"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 15.5a4.5 4.5 0 0 1-.6-9 5.5 5.5 0 0 1 10.4.3 4.4 4.4 0 0 1-.8 8.7z"/><circle cx="8.5" cy="19" r="1.4"/><circle cx="5" cy="21.5" r=".8"/></svg></span>You</p><p class="q">“Wait, which medicine did they change?”</p></div>
-      <div class="card"><p class="who"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 15.5a4.5 4.5 0 0 1-.6-9 5.5 5.5 0 0 1 10.4.3 4.4 4.4 0 0 1-.8 8.7z"/><circle cx="8.5" cy="19" r="1.4"/><circle cx="5" cy="21.5" r=".8"/></svg></span>You</p><p class="q">“I couldn’t answer the ER’s questions.”</p></div>
-      <div class="card"><p class="who"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 15.5a4.5 4.5 0 0 1-.6-9 5.5 5.5 0 0 1 10.4.3 4.4 4.4 0 0 1-.8 8.7z"/><circle cx="8.5" cy="19" r="1.4"/><circle cx="5" cy="21.5" r=".8"/></svg></span>You</p><p class="q">“We missed the follow-up, and the next opening is months away.”</p></div>
+<section class="band-sage">
+  <div class="wrap doc">
+    <h2>What version 1.0 does</h2>
+    <div class="pair">
+      <div class="card"><h3>Health profile</h3><p>Conditions with ICD-10 codes, medications, doctors and appointments in one place.</p></div>
+      <div class="card"><h3>AI visit preparation</h3><p>Drafts questions for an upcoming visit, looking up relevant history, medications and past visits before it finishes.</p></div>
+      <div class="card"><h3>After-visit summaries</h3><p>Upload the PDF you were given. It is read on your computer, you review it, then it updates your profile.</p></div>
+      <div class="card"><h3>Action items</h3><p>Follow-ups, labs and referrals stay on a “needs attention” list until you snooze or resolve them.</p></div>
     </div>
   </div>
 </section>
 
-<section class="center band-deep load-section" id="load">
-  <div class="wrap">
-    <h2><span data-for="me">Less to carry in your head</span><span data-for="care">Less for you to carry in your head</span></h2>
-    <p class="lead"><span data-for="me">HealthSteward is designed to take on much of the remembering, sorting and following up.</span><span data-for="care">HealthSteward is designed to take on much of the remembering, sorting and following up, for both of you.</span></p>
-    <ul class="points">
-      <li><span aria-hidden="true">✓</span><span data-for="me">What to do next</span><span data-for="care">What needs doing next</span></li>
-      <li><span aria-hidden="true">✓</span>Which past visits and details matter</li>
-      <li><span aria-hidden="true">✓</span><span data-for="me">How to get ready</span><span data-for="care">How to get ready together</span></li>
-      <li><span aria-hidden="true">✓</span>Follow-ups still to book</li>
-      <li><span aria-hidden="true">✓</span><span data-for="me">Who can help</span><span data-for="care">Who’s doing what</span></li>
-    </ul>
-    <p class="go"><a class="btn" href="#waitlist">Join the waitlist</a></p>
+<section id="privacy">
+  <div class="wrap doc">
+    <h2>Where your data goes</h2>
+    <p>Health information is sensitive. If you choose an outside AI provider, the app does its best to mask identifying details before sending, but no masking is 100% reliable.</p>
+    <div class="pair">
+      <div class="card"><h3>On your computer (default)</h3><p>Reading PDFs always uses a local model, and visit prep does by default. With the default settings, your records stay on your computer.</p></div>
+      <div class="card"><h3>Outside provider (optional)</h3><p>You can switch visit prep to Claude or another compatible provider in Settings. The app leaves out your name, sends your age instead of your birth date, drops doctors’ names and contact fields, and tries to mask identifying details in notes.</p></div>
+    </div>
+    <p>To help you prepare, the AI needs your health details, such as conditions, medications, side effects and allergies, so those are sent, along with clinic names. A few fields, including a medicine’s purpose and side effects and your allergies, aren’t checked for names or contact details, and name detection can miss names. If you’d rather nothing is sent, keep the default local setting.</p>
   </div>
 </section>
 
-<section id="how">
-  <div class="wrap">
-    <div class="center"><h2><span data-for="me">Five ways it’s designed to help</span><span data-for="care">Five ways it’s designed to help you care for them</span></h2><p><span data-for="me">Meet Emily, an example patient with four doctors across three health systems.</span><span data-for="care">Meet Emily, an example patient with four doctors across three health systems, and Jason, Emily’s husband, who helps with care.</span></p></div>
-
-    <div class="ftabs" role="tablist" aria-label="Five features">
-      <button type="button" role="tab" id="ft-record" aria-controls="record"><b aria-hidden="true">1</b>One record</button>
-      <button type="button" role="tab" id="ft-prep" aria-controls="prep"><b aria-hidden="true">2</b>Visit prep</button>
-      <button type="button" role="tab" id="ft-village" aria-controls="village"><b aria-hidden="true">3</b><span data-for="me">Your Village</span><span data-for="care">Their Village</span></button>
-      <button type="button" role="tab" id="ft-ask" aria-controls="ask"><b aria-hidden="true">4</b><span>Ask by text or voice <em class="later">Later</em></span></button>
-      <button type="button" role="tab" id="ft-attention" aria-controls="attention"><b aria-hidden="true">5</b>What needs attention</button>
-    </div>
-
-    <div class="feature" id="record" role="tabpanel" aria-labelledby="ft-record">
-      <div class="copy"><span class="num">1</span><h3>One record</h3>
-        <p><span data-for="me">Conditions, medications, labs, doctors and appointments from your different providers, organized in one place.</span><span data-for="care">Their conditions, medications, labs, doctors and appointments in one place, as far as they share them with you.</span></p>
-        <p class="eg" data-for="me"><strong>For example:</strong> a new specialist asks what you’ve already tried. You could look it up instead of rebuilding it from memory.</p>
-        <p class="eg" data-for="care"><strong>For example:</strong> a new intake form asks for their medicines. If they’ve shared that list with you, you wouldn’t have to piece it together.</p>
-        <p class="also"><strong>Also planned:</strong> daily diary, symptom tracker and managing a family member’s record.</p>
-        <span class="status">In development</span></div>
-      <figure><div class="screen"><div class="bar"><i></i><i></i><i></i></div><video class="clip" data-clip="record" muted loop playsinline preload="none" aria-label="Clip: scrolling through Emily’s conditions, then her medication history and lab trends"></video></div><figcaption><span><span data-for="me">Concept preview with sample data. Design will change.</span><span data-for="care">Emily’s own view. Concept preview; design will change.</span></span> <button type="button" class="playpause">Play</button></figcaption></figure>
-    </div>
-
-    <div class="feature" id="prep" role="tabpanel" aria-labelledby="ft-prep">
-      <div class="copy"><span class="num">2</span><h3>Visit prep</h3>
-        <p><span data-for="me">What changed since your last visit, and questions worth asking, with each point linked to its source so you can check it.</span><span data-for="care">What changed since their last visit, and questions worth asking, with each point linked to its source so you can check it together.</span></p>
-        <p class="eg" data-for="me"><strong>For example:</strong> on a foggy or painful day, your questions would already be written down when you walk in.</p>
-        <p class="eg" data-for="care"><strong>For example:</strong> they share the visit prep with you. You could talk it through, suggest edits and add questions together beforehand, whether or not you’ll be at the appointment.</p>
-        <p class="also"><strong>Also planned:</strong> after-visit notes, and emailing visit prep to <span data-for="me">your</span><span data-for="care">their</span> doctor.</p>
-        <span class="status">In development</span></div>
-      <figure><div class="screen"><div class="bar"><i></i><i></i><i></i></div><video class="clip" data-clip="prep" muted loop playsinline preload="none" aria-label="Clip: preparing for a visit, then scrolling through the summary and questions to ask"></video></div><figcaption><span><span data-for="me">Concept preview with sample data. Design will change.</span><span data-for="care">Emily’s own view. Concept preview; design will change.</span></span> <button type="button" class="playpause">Play</button></figcaption></figure>
-    </div>
-
-    <div class="feature" id="village" role="tabpanel" aria-labelledby="ft-village">
-      <div class="copy"><span class="num">3</span><h3><span data-for="me">Your Village</span><span data-for="care">Their Village</span></h3>
-        <div data-for="me"><p>Invite people you trust, choose exactly what each one sees, and share the to-do list so it isn’t all on you.</p></div>
-        <div data-for="care"><p>See what they’ve chosen to share with you, take on tasks, and know who is doing what.</p></div>
-        <p class="eg" data-for="me"><strong>For example:</strong> you’re recovering from a procedure. Someone you trust could step in for the ride or the follow-up call.</p>
-        <p class="eg" data-for="care"><strong>For example:</strong> you need to step in on short notice. You could see what’s still open and who has it, within what they’ve shared.</p>
-        <details class="how-member" data-for="me"><summary>How membership works</summary><ul class="rules"><li>A member helps with your care. Being a member doesn’t give them a record of their own.</li><li>Planned for the <a href="pricing.html">Plus and Family plans</a>.</li><li>Each person counts once, however many patients they help.</li><li>Patients on a Family plan don’t see each other’s records unless added as members, which counts toward the plan’s total.</li></ul></details>
-        <details class="how-member" data-for="care"><summary>How membership works</summary><ul class="rules"><li>As a member, you help with their care. Being a member doesn’t give you a record of your own.</li><li>Planned for the <a href="pricing.html">Plus and Family plans</a>.</li><li>Each person counts once, however many patients they help.</li><li>Patients on a Family plan don’t see each other’s records unless added as members, which counts toward the plan’s total.</li></ul></details>
-        <p class="also"><strong>Also planned:</strong> emergency contact access.</p>
-        <span class="status plan">Planned</span></div>
-      <figure data-for="me"><div class="screen"><div class="bar"><i></i><i></i><i></i></div><video class="clip" data-clip="village" muted loop playsinline preload="none" aria-label="Clip: choosing what a Village member can see, then the task list and reminders"></video></div><figcaption><span>Concept preview with sample data. Design will change.</span> <button type="button" class="playpause">Play</button></figcaption></figure>
-      <figure data-for="care"><video class="clip phone" data-clip="village-care" data-phone-only muted loop playsinline preload="none" aria-label="Clip: adding a task to the shared list and giving it to Jason"></video><figcaption><span>The shared task list, shown from Emily’s side. Concept preview.</span> <button type="button" class="playpause">Play</button></figcaption></figure>
-    </div>
-
-    <div class="feature" id="ask" role="tabpanel" aria-labelledby="ft-ask">
-      <div class="copy"><span class="num">4</span><h3><span data-for="me">Ask your record, by typing or talking</span><span data-for="care">Ask about their record, by typing or talking</span></h3>
-        <div data-for="me"><p>Type your question, or tap <strong>Speak</strong> and say it out loud. The idea is a plain-language answer, like what changed with a medication, with the documents behind it. People in your Village could ask too, within what you share with them.</p></div>
-        <div data-for="care"><p>Type a question, or tap <strong>Speak</strong>, about what’s been shared with you. Answers are designed to use only that, with the documents behind them.</p></div>
-        <p class="eg" data-for="me"><strong>For example:</strong> during an endometriosis flare, you could say your question instead of typing it. The same goes if typing is hard for any other reason, such as sore hands, fatigue or age.</p>
-        <p class="eg" data-for="care"><strong>For example:</strong> your hands are full. You could ask out loud which medicines they take, if they’ve shared that list with you.</p>
-        <p class="eg" data-for="care"><strong>In an emergency:</strong> they’re unconscious in the ER. You could show the doctors treating them the medicines, allergies and conditions they’ve shared with you, with the source documents to check.</p>
-        <span class="status plan">Planned after the first release, at extra cost</span></div>
-      <figure data-for="me"><div class="screen"><div class="bar"><i></i><i></i><i></i></div><video class="clip" data-clip="ask" muted loop playsinline preload="none" aria-label="Clip: asking a question by voice, then the answer and the documents behind it"></video></div><figcaption><span>Concept preview with sample data. Design will change.</span> <button type="button" class="playpause">Play</button></figcaption></figure>
-      <figure data-for="care"><video class="clip phone" data-clip="ask-care" data-phone-only muted loop playsinline preload="none" aria-label="Clip: Jason sees what Emily shared with him and asks which medications she takes"></video><figcaption><span>What Jason, Emily’s husband, might see. Concept preview.</span> <button type="button" class="playpause">Play</button></figcaption></figure>
-    </div>
-
-    <div class="feature" id="attention" role="tabpanel" aria-labelledby="ft-attention">
-      <div class="copy"><span class="num">5</span><h3>What needs attention</h3>
-        <div data-for="me"><p>The idea is one list of the follow-ups, lab tests and referrals still open, so you can snooze them or mark them done.</p></div>
-        <div data-for="care"><p>The idea is that you can see which follow-ups, lab tests and referrals are still open for them, within what they’ve shared.</p></div>
-        <p class="eg" data-for="me"><strong>For example:</strong> the repeat blood test your doctor ordered would stay on the list until you mark it done or snooze it.</p>
-        <p class="eg" data-for="care"><strong>For example:</strong> a follow-up nobody has booked would still be listed, so someone could take it on.</p>
-        <p class="also"><strong>Also planned:</strong> gentle reminders and calendar integration.</p>
-        <span class="status">In development</span></div>
-      <figure><div class="screen"><div class="bar"><i></i><i></i><i></i></div><video class="clip" data-clip="attention" muted loop playsinline preload="none" aria-label="Clip: Emily’s open follow-up, lab test and referral. One is snoozed, one is marked done, and the snoozed list is opened"></video></div><figcaption><span><span data-for="me">The open-source version, with an example patient.</span><span data-for="care">Emily’s own view in the open-source version, with example data.</span></span> <button type="button" class="playpause">Play</button></figcaption></figure>
-    </div>
-
+<section class="band-sage" id="start">
+  <div class="wrap doc">
+    <h2>Setting it up</h2>
+    <p>Setup currently needs a terminal. The steps are in the <a href="https://github.com/nidhi-menon/HealthSteward#quick-start">README</a>. Version 1.0 isn’t getting new features for now. Questions are welcome in <a href="https://github.com/nidhi-menon/HealthSteward/discussions">GitHub Discussions</a>.</p>
   </div>
 </section>
 
-<section class="center band-sage stats-section">
-  <div class="wrap">
-    <h2>You’re far from the only one</h2>
-    <div class="stats" data-for="me">
-      <div class="card stat"><b>51%</b><p>of U.S. adults have multiple chronic conditions.<br><a href="https://www.cdc.gov/pcd/issues/2025/24_0539.htm">CDC, 2023 survey data</a></p></div>
-      <div class="card stat"><b>59%</b><p>of U.S. adults have more than one patient portal or online medical record.<br><a href="https://healthit.gov/data/data-briefs/individuals-access-and-use-patient-portals-and-smartphone-health-apps-2024/">ASTP/ONC, 2024 national survey</a></p></div>
-    </div>
-    <div class="stats" data-for="care">
-      <div class="card stat"><b>63M</b><p>U.S. adults provide ongoing care to an adult or child with a medical condition or disability.<br><a href="https://www.caregivingintheus.org/wp-content/uploads/2026/03/caregiving-in-us-2025.doi_.10.26419-2fppi.00373.001.pdf">AARP and National Alliance for Caregiving, 2025</a></p></div>
-      <div class="card stat"><b>64%</b><p>of family caregivers of adults communicate with that person’s health care providers.<br><a href="https://www.caregivingintheus.org/wp-content/uploads/2026/03/caregiving-in-us-2025.doi_.10.26419-2fppi.00373.001.pdf">Caregiving in the US 2025 report</a></p></div>
-    </div>
-  </div>
-</section>
-
-<section class="band-deep">
-  <div class="wrap center">
-    <h2><span data-for="me">Your health information stays yours</span><span data-for="care">Their health information stays theirs</span></h2>
-    <div class="cards">
-      <div class="card"><h3>Never sold</h3><p><span data-for="me">Your health data is not for sale.<br><strong>Not now, not ever.</strong></span><span data-for="care">Health data is not for sale.<br><strong>Not now, not ever.</strong></span></p></div>
-      <div class="card"><h3><span data-for="me">You decide who sees what</span><span data-for="care">They decide who sees what</span></h3><p><span data-for="me">We’re designing sharing so you pick each person and what they can view.</span><span data-for="care">We’re designing sharing so they pick each person, including you, and what each can view.</span></p></div>
-      <div class="card"><h3><span data-for="me">Change your mind</span><span data-for="care">They can change their mind</span></h3><p><span data-for="me">The plan is that you can remove someone’s access, or disconnect a health system, when you choose.</span><span data-for="care">The plan is that they can remove someone’s access, or disconnect a health system, when they choose.</span></p></div>
-    </div>
-  </div>
-</section>
-
-<section id="story">
-  <div class="wrap">
-    <h2>Why this exists</h2>
-    <div class="story">
-      <img class="photo" src="assets/founder.jpg" width="780" height="975" loading="lazy" alt="Nidhi Menon, founder of HealthSteward, standing beside a large old tree">
-      <div>
-        <blockquote>“I was the only person with the full picture, but I was also the one least equipped to hold it.”</blockquote>
-        <p class="short-story" style="margin-top:22px">I live with several chronic conditions. With a newborn and postpartum depression, managing my own care collapsed, and nobody really knew. I’m a machine learning engineer, previously Principal ML Engineer at Autodesk, so I set out to build what I needed.</p>
-        <details class="more-story"><summary><span class="closed">Read my full story</span><span class="opened">Show the short version</span></summary>
-          <p>I live with PMOS (formerly PCOS), endometriosis, adenomyosis and Hashimoto’s, among other conditions. I spent 15 years seeking a diagnosis, often gaslit and dismissed. Then I learned that managing my own care was a second, unpaid job: holding in my head what had changed since my last visit, what other doctors said and what the tests showed.</p>
-          <p>When life with a newborn and postpartum depression added new layers, it all collapsed. I gave up on taking my medicines and booking follow-ups and lab tests. My TSH, a thyroid marker, shot up, which worsened my health, mood and depression in a cycle. Nobody really knew. My family had no view into my care, and for most of my doctors and their institutions, noticing wasn’t part of anyone’s job.</p>
-        <p>I’m a machine learning engineer, with a master’s in computer science (machine learning) from Georgia Tech, so I set out to build what I needed. Before that, I spent 6.5 years at Autodesk, rising to Principal ML Engineer and shipping production ML products at scale. I also served as my organization’s Privacy Champion, reviewing AI projects for compliance in handling personal information.</p>
-        <p>What I built grew into an open-source project as people around me showed interest, and now into the app we’re building.</p>
-        </details>
-        <p><strong>Nidhi Menon</strong>, founder</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="band-sage" id="faq">
-  <div class="wrap faq">
-    <h2>Questions</h2>
-    <details><summary>Can I use HealthSteward today?</summary><p>The consumer app is still in development. An open-source version you run on your own computer is available now. It needs some technical setup. Connecting health records will work with US health systems only for now.</p></details>
-    <details><summary>What is an AI care coordinator?</summary><p>Software meant to take on the organizing work between appointments: gathering <span data-for="me">what providers gave you</span><span data-for="care">what their providers gave them</span>, tracking what changed and what’s still open, and helping prepare for the next visit.</p></details>
-    <details><summary>Does it give medical advice?</summary><p><span data-for="me">No. It is not a substitute for clinical judgment. It helps you prepare to talk with your care team.</span><span data-for="care">No. It is not a substitute for clinical judgment. It helps you both prepare to talk with their care team.</span></p></details>
-    <details><summary>Is it for caregivers too?</summary><p><span data-for="me">That’s the plan. Through the Village, a person can share chosen parts of their record with family or friends who help.</span><span data-for="care">That’s the plan. Through their Village, the person you care for can share chosen parts of their record with you.</span></p></details>
-    <details><summary><span data-for="me">Does it replace my patient portal?</span><span data-for="care">Does it replace their patient portal?</span></summary><p><span data-for="me">No. Your portals stay where your providers keep them. The aim is to bring the picture together on your side.</span><span data-for="care">No. Their portals stay where their providers keep them. The aim is to bring the picture together for the two of you.</span></p></details>
-    <details><summary><span data-for="me">How will you protect my health data?</span><span data-for="care">How will you protect their health data?</span></summary><p><span data-for="me">Health data is private and sensitive. HealthSteward’s founder is a patient who needs this too, and puts its privacy first. We will never sell your health data. Not now, not ever. If the law requires it, such as through a valid court order or search warrant, we may have to share it.</span><span data-for="care">Health data is private and sensitive. HealthSteward’s founder is a patient who needs this too, and puts its privacy first. We will never sell health data, theirs or yours. Not now, not ever. If the law requires it, such as through a valid court order or search warrant, we may have to share it.</span></p></details>
-    <details><summary>Who will handle health data, and does HIPAA apply?</summary><p>We haven’t signed contracts with providers for the app yet, so we aren’t naming any. We’re evaluating cloud, records and AI companies on their privacy policies, their security, how they may use data, and whether their contract terms make sense for HealthSteward and the people who use it. We’ll update this website with details as contracts are put in place.</p><p><span data-for="me">HealthSteward isn’t a HIPAA covered entity. It’s a tool you choose to use for your own purposes, so HIPAA doesn’t apply to it the way it applies to your doctor’s office.</span><span data-for="care">HealthSteward isn’t a HIPAA covered entity. It’s a tool people choose for their own care, or to help with someone else’s, so HIPAA doesn’t apply to it the way it applies to a doctor’s office.</span> <strong>Health information is still sensitive, and we’re building HealthSteward to treat it that way.</strong> Other privacy laws, including state health privacy laws, can apply. For what the website and waitlist collect today, see the <a href="privacy.html">privacy notice</a>.</p></details>
-    <details><summary>What will it cost?</summary><p>Pricing is tentative: monthly plans from $20, with a lower price for paying yearly. The Village is planned for the Plus and Family plans. <a href="pricing.html">See the plans and what goes into the price</a>.</p></details>
-  </div>
-</section>
-
-<section class="final" id="waitlist">
-  <div class="wrap">
-    <h2><span data-for="me">The coordinator your care never had.</span><span data-for="care">The coordinator their care never had.</span></h2>
-    <p>We’re building it with early users. Join the waitlist and help shape it.</p>
-    <form class="signup" data-placement="final" novalidate>
-      <div class="hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
-      <input type="email" aria-label="Email address" placeholder="you@example.com" autocomplete="email">
-      <label class="age"><input type="checkbox" name="adult"><span>I’m 18 or older and get or manage healthcare in the US</span></label>
-      <button class="btn">Join the waitlist</button>
-    </form>
-    <p class="fine">In development. Joining means occasional emails about the app. Ask to be removed anytime. <a href="privacy.html">Privacy notice</a></p>
+<section id="site-privacy">
+  <div class="wrap doc">
+    <h2>Website privacy</h2>
+    <p>Effective January 1, 2027. This website counts visits and clicks with Umami, which sets no cookies and does not count your visit if your browser sends Do Not Track. The host (GitHub Pages) and Umami process technical details such as IP address, browser, device, approximate location, the referring site, pages viewed and actions taken, to run the site and count visits. We don’t sell this information. Questions or requests: <a href="mailto:contact@healthstewardai.com">contact@healthstewardai.com</a>. The Ekavya app and waitlist have their own <a href="https://ekavyahealth.com/privacy">privacy notice</a>.</p>
   </div>
 </section>
 </main>
-
 <footer>
   <div class="wrap">
     <p class="totop"><a href="#">Back to top ↑</a></p>
-    <nav aria-label="Footer"><a href="pricing.html">Pricing</a><a href="mailto:contact@healthstewardai.com">Contact</a><a href="privacy.html">Privacy</a><a href="health-privacy.html">Consumer health data privacy</a><a href="early-access-terms.html">Early-access terms</a><a href="https://www.linkedin.com/company/healthsteward-ai/">LinkedIn</a><a href="open-source.html">Open source</a></nav>
-    <p>Not a substitute for clinical judgment. Product screens show concept previews, or the open-source version where noted, with fictional people and organizations. Product clips and the founder photo are not covered by the open-source license.</p>
+    <nav aria-label="Footer"><a href="https://github.com/nidhi-menon/HealthSteward">GitHub</a><a href="https://github.com/nidhi-menon/HealthSteward/discussions">Discussions</a><a href="mailto:contact@healthstewardai.com">Contact</a><a href="/#site-privacy">Website privacy</a><a href="https://ekavyahealth.com/?ref=healthsteward">Ekavya</a></nav>
+    <p>Not a substitute for clinical judgment.</p>
     <p class="copyright">© 2026 Nidhi Menon</p>
   </div>
 </footer>
-
-<dialog id="more" aria-labelledby="more-h">
-  <form class="dlg" id="survey">
-    <div id="q">
-      <h2 id="more-h" tabindex="-1">You’re on the list.</h2>
-      <p class="note" id="more-note"><strong>That’s all you need to do.</strong> No confirmation email will follow. If you have a minute, these optional questions help us build the right thing.</p>
-      <fieldset><legend>What best describes your role?</legend><div class="chips">
-        <label><input type="radio" name="profile" value="me"><span>I manage my own healthcare</span></label>
-        <label><input type="radio" name="profile" value="care"><span>I care for someone</span></label>
-        <label><input type="radio" name="profile" value="both"><span>Both</span></label></div></fieldset>
-      <fieldset><legend>How many doctors were seen in the past year?</legend><div class="chips">
-        <label><input type="radio" name="doctors" value="1"><span>1</span></label><label><input type="radio" name="doctors" value="2-3"><span>2–3</span></label><label><input type="radio" name="doctors" value="4-6"><span>4–6</span></label><label><input type="radio" name="doctors" value="7+"><span>7 or more</span></label></div></fieldset>
-      <fieldset><legend>Across how many patient portals or health systems?</legend><div class="chips">
-        <label><input type="radio" name="systems" value="1"><span>1</span></label><label><input type="radio" name="systems" value="2"><span>2</span></label><label><input type="radio" name="systems" value="3"><span>3</span></label><label><input type="radio" name="systems" value="4+"><span>4 or more</span></label><label><input type="radio" name="systems" value="ns"><span>Not sure</span></label></div></fieldset>
-      <fieldset aria-describedby="plan-note"><legend>At these tentative prices, which plan fits your needs best?</legend><div class="chips choices">
-        <label><input type="radio" name="plan" value="solo"><span><b>Solo $20/month</b><small>1 patient’s record, no Village</small></span></label>
-        <label><input type="radio" name="plan" value="plus"><span><b>Plus $25/month</b><small>1 patient’s record, Village with 2 members, shared tasks</small></span></label>
-        <label><input type="radio" name="plan" value="family"><span><b>Family $70/month</b><small>3 patients’ records (more as an add-on), Village with 5 members, shared tasks</small></span></label>
-        <label><input type="radio" name="plan" value="none"><span><b>None of these</b></span></label>
-        </div>
-        <p class="note" id="plan-note" style="margin-top:10px">Tentative pricing. <a href="pricing.html" target="_blank">Compare plans<span class="vh"> (opens in a new tab)</span></a></p></fieldset>
-      <fieldset><legend>Want to be an early user?</legend><div class="chips">
-        <label><input type="radio" name="early" value="yes"><span>Yes</span></label><label><input type="radio" name="early" value="no"><span>No</span></label></div>
-        <p class="note" style="margin-top:8px">3 months free for 100 early users. Answering helps us choose them. <a href="early-access-terms.html" target="_blank">Early-access terms apply.<span class="vh"> (opens in a new tab)</span></a></p></fieldset>
-      <label class="consent"><input type="checkbox" id="ok"><span>I agree to HealthSteward collecting my answers, including my role and doctor and portal counts, and linking them to my email, to understand care needs, plan the app and pricing, and contact early users.</span></label>
-      <p class="consent-info">We don’t share these answers. Withdraw anytime at contact@healthstewardai.com. <a href="health-privacy.html" target="_blank" rel="noopener">Consumer health data privacy policy</a></p>
-      <p class="err" id="survey-err" role="alert" hidden>Please tick the box to send your answers, or choose “No thanks, I’m done”.</p>
-      <div class="row"><button class="btn">Send answers</button><button type="button" class="ghost" data-close>No thanks, I’m done</button></div>
-    </div>
-    <div id="done" hidden>
-      <h2 id="done-h" tabindex="-1">Thank you.</h2>
-      <p>Know someone juggling several doctors? Send them this page.</p>
-      <div class="row"><button type="button" class="btn" id="copy">Copy share link</button><button type="button" class="ghost" data-close>Close</button></div>
-    </div>
-  </form>
-</dialog>
-
-<script>
-(function(){
-  var root=document.documentElement, qs=new URLSearchParams(location.search);
-  var $=function(s){return document.querySelector(s)}, $$=function(s){return Array.prototype.slice.call(document.querySelectorAll(s))};
-  function setWho(w){root.dataset.who=w;$$('[data-for]').forEach(function(e){e.hidden=e.dataset.for!==w});
-    $$('.tabs [role=tab]').forEach(function(t){var on=t.dataset.who===w;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;if(on)$('#hero-copy').setAttribute('aria-labelledby',t.id)});document.dispatchEvent(new Event('whochange'))}
-  setWho(qs.get('for')==='caregiver'?'care':'me');
-  // the quote row can be reached with the keyboard only while it scrolls
-  if(window.ResizeObserver){var rows=new ResizeObserver(function(list){list.forEach(function(x){var e=x.target;if(e.scrollWidth>e.clientWidth+1)e.tabIndex=0;else e.removeAttribute('tabindex')})});$$('.voices').forEach(function(e){rows.observe(e)})}
-  // FAQ: opening a question closes the one before it
-  var faqs=$$('.faq details');
-  faqs.forEach(function(d){d.addEventListener('toggle',function(){
-    if(!d.open)return;
-    faqs.forEach(function(o){if(o!==d)o.open=false});
-    var r=d.getBoundingClientRect();if(r.top<0)d.scrollIntoView({block:'start'});
-  })});
-  var tb=$('.theme');
-  function label(){tb.setAttribute('aria-label','Switch to '+(root.dataset.theme==='dark'?'light':'dark')+' mode')}
-  tb.onclick=function(){var t=root.dataset.theme==='dark'?'light':'dark';root.dataset.theme=t;try{localStorage.setItem('hs-theme',t)}catch(e){}label()};
-  label();
-  $$('.tabs [role=tab]').forEach(function(t,i,all){t.onclick=function(){setWho(t.dataset.who)};
-    t.onkeydown=function(e){if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();var n=all[(i+1)%all.length];setWho(n.dataset.who);n.focus()}}});
-
-  var stage=$('#stage'),timer;
-  function play(){clearTimeout(timer);
-    if(matchMedia('(prefers-reduced-motion: reduce)').matches||qs.has('still')){stage.classList.add('in');return}
-    stage.classList.remove('in');timer=setTimeout(function(){stage.classList.add('in')},1700)}
-  $('.replay').onclick=play; play();
-
-  // the five features, one at a time
-  var ftabs=$$('.ftabs [role=tab]');
-  function pick(id,focus){ftabs.forEach(function(t){var on=t.getAttribute('aria-controls')===id;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;$('#'+t.getAttribute('aria-controls')).hidden=!on;if(on&&focus)t.focus()});fnavUpdate()}
-  // Previous / Next under the panels, so you can move on without scrolling back up to the tabs
-  var fnames={record:'One record',prep:'Visit prep',village:'Village',ask:'Ask by text or voice',attention:'What needs attention'};
-  var fids=ftabs.map(function(t){return t.getAttribute('aria-controls')});
-  var fnav=document.createElement('div');fnav.className='fnav';
-  fnav.innerHTML='<button type="button" class="prev"></button><button type="button" class="next"></button>';
-  $('#attention').insertAdjacentElement('afterend',fnav);
-  var fprev=$('.prev',fnav),fnext=$('.next',fnav);
-  function fnavUpdate(){
-    var i=fids.indexOf(ftabs.filter(function(t){return t.getAttribute('aria-selected')==='true'})[0].getAttribute('aria-controls'));
-    fprev.hidden=i<=0;fnext.hidden=i>=fids.length-1;
-    // the number circle matches the tabs above: arrow, then number and name
-    if(i>0){fprev.innerHTML='<span class="arrow" aria-hidden="true">←</span><b aria-hidden="true">'+i+'</b>'+fnames[fids[i-1]];fprev.dataset.to=fids[i-1]}
-    if(i<fids.length-1){fnext.innerHTML='<b aria-hidden="true">'+(i+2)+'</b>'+fnames[fids[i+1]]+'<span class="arrow" aria-hidden="true">→</span>';fnext.dataset.to=fids[i+1]}
-  }
-  [fprev,fnext].forEach(function(b){b.onclick=function(){pick(b.dataset.to,true);showTabs()}});
-  function isFeature(id){return ftabs.some(function(t){return t.getAttribute('aria-controls')===id})}
-  function showTabs(){$('.ftabs').scrollIntoView()}
-  ftabs.forEach(function(t,i){t.onclick=function(){pick(t.getAttribute('aria-controls'))};
-    t.onkeydown=function(e){var k={ArrowRight:i+1,ArrowLeft:i-1,Home:0,End:ftabs.length-1}[e.key];if(k===undefined)return;e.preventDefault();pick(ftabs[(k+ftabs.length)%ftabs.length].getAttribute('aria-controls'),true)}});
-  // the arrow in the top graphic runs from the hub to the list below it
-  var hub=$('.hub'),ways=$('.ways');
-  function wire(){ways.style.setProperty('--wire',Math.max(0,ways.offsetTop-hub.offsetTop-hub.offsetHeight/2)+'px')}
-  if('ResizeObserver' in window){var ro=new ResizeObserver(wire);[$('#stage'),hub,ways].forEach(function(e){ro.observe(e)})}
-  addEventListener('load',wire);document.addEventListener('whochange',wire);wire();
-
-  // the numbered links in the top graphic open their feature
-  $$('.ways a').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var id=a.getAttribute('href').slice(1);pick(id);history.replaceState(null,'','#'+id);showTabs();$('#ft-'+id).focus({preventScroll:true})})});
-  var linked=location.hash.slice(1);pick(isFeature(linked)?linked:'record');
-  if(linked==='village')$$('.how-member').forEach(function(d){d.open=true}); // arriving from the pricing page
-  if(isFeature(linked))addEventListener('load',function(){document.fonts.ready.then(function(){setTimeout(showTabs,150)})});
-  addEventListener('hashchange',function(){var id=location.hash.slice(1);if(isFeature(id)){pick(id);showTabs()}});
-
-  // feature clips: load the right size, play only while on screen, never autoplay with reduced motion
-  var narrow=matchMedia('(max-width:600px)'), calm=matchMedia('(prefers-reduced-motion: reduce)').matches||qs.has('still');
-  var clips=$$('video.clip');
-  function load(v){var phone=v.hasAttribute('data-phone-only')||narrow.matches, name=v.dataset.clip+(narrow.matches&&!v.hasAttribute('data-phone-only')?'-phone':'');
-    if(v.dataset.loaded===name)return;v.dataset.loaded=name;v.width=phone?780:1248;v.height=phone?1560:960;v.poster='clips/'+name+'.jpg';v.src='clips/'+name+'.mp4'}
-  function sync(v){var run=v.seen&&(v.wanted===true||(v.wanted!==false&&!calm));if(run){var go=v.play();if(go)go.catch(function(){})}else v.pause()}
-  clips.forEach(function(v){load(v);v.muted=true;var b=v.closest('figure').querySelector('.playpause'),heading=v.closest('.feature').querySelector('h3');
-    function show(){var t=v.paused?'Play':'Pause';b.textContent=t;b.setAttribute('aria-label',t+' clip: '+heading.innerText)}
-    document.addEventListener('whochange',show);
-    v.addEventListener('play',show);v.addEventListener('pause',show);show();
-    b.onclick=function(){v.wanted=v.paused;v.seen=true;sync(v)}});
-  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(list){list.forEach(function(e){e.target.seen=e.intersectionRatio>=.35;sync(e.target)})},{threshold:[0,.35]});clips.forEach(function(v){io.observe(v)})}
-  narrow.addEventListener('change',function(){clips.forEach(function(v){load(v);sync(v)})});
-
-})();
-</script>
 <script src="assets/analytics.js"></script>
-<script src="assets/waitlist.js"></script>
-<script>
-  // ?to=waitlist scrolls to the signup form; query params survive in-app browsers that drop #fragments.
-  // Anchors from the earlier site map to their new places.
-  (function () {
-    var moved = { '#waitlist-form': 'waitlist', '#what': 'how', '#status': 'how', '#motivation': 'story', '#from-me': 'story' }[location.hash];
-    var el = moved && document.getElementById(moved);
-    if (el) addEventListener('load', function () { el.scrollIntoView(); });
-  })();
-  (function () {
-    if (new URLSearchParams(location.search).get('to') !== 'waitlist') return;
-    var el = document.getElementById('waitlist');
-    if (!el) return;
-    function go() { el.scrollIntoView(); }
-    if (document.readyState === 'complete') go(); else window.addEventListener('load', go);
-  })();
-</script>
 </body>
 </html>
